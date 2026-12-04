@@ -5,6 +5,8 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * *' # Daily at 05:17 UTC
 
 permissions:
   contents: read
